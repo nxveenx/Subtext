@@ -1,0 +1,10 @@
+[
+  {"start": 0, "end": 9, "text": "Thanks for making time today. I wanted to walk you through the pilot we discussed."},
+  {"start": 10, "end": 19, "text": "Sure, sounds good. We have been looking for something like this for a while."},
+  {"start": 20, "end": 29, "text": "Great. The team plan is 40 dollars per seat each month, with a free setup."},
+  {"start": 31, "end": 36, "text": "Hm. Okay. That is a bit more than we expected."},
+  {"start": 40, "end": 44, "text": "Let me check with my manager. I am not sure about the budget."},
+  {"start": 50, "end": 59, "text": "We could start with five seats and see how the first month goes, no commitment."},
+  {"start": 60, "end": 69, "text": "That could work actually. Can you send me the details by email?"},
+  {"start": 70, "end": 79, "text": "Of course. I will send it today along with a short case study."}
+]

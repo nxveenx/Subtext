@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subtext: hear what's beneath what they said</title>
+  <meta name="description" content="Open-source coach that marks the moments that mattered in a conversation, offers likely readings with honest uncertainty, and suggests ways to respond. Runs on free AI keys.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="/">Subtext</a>
+    <a class="gh" href="https://github.com/nxveenx/Subtext">Source on GitHub</a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Hear what&rsquo;s beneath what they said.</h1>
+      <p>Paste a conversation. Subtext marks the moments that mattered, offers likely readings with honest uncertainty, and suggests ways to respond. Free and open source.</p>
+    </section>
+
+    <section id="result" class="result" aria-live="polite"></section>
+
+    <section class="workbench" aria-labelledby="try-title">
+      <h2 id="try-title">Read your own conversation</h2>
+      <div class="grid">
+        <div class="sheet">
+          <label for="transcript">Conversation</label>
+          <textarea id="transcript" rows="14" spellcheck="false" placeholder="0:00 Thanks for making time today.&#10;0:10 Sure, sounds good.&#10;0:20 The plan is 40 dollars per seat…"></textarea>
+          <p class="hint">One line per turn. Start a line with a time such as 0:31 and Subtext also compares speaking pace.</p>
+        </div>
+
+        <div class="controls">
+          <label for="goal">What did you want from it?</label>
+          <input id="goal" type="text" placeholder="Close the pilot" autocomplete="off">
+
+          <fieldset class="keys">
+            <legend>Free AI keys</legend>
+            <p class="hint">Add one or more. If a key runs out of free capacity, the next one takes over.</p>
+            <div id="keys"></div>
+            <label class="check"><input type="checkbox" id="remember"> Remember keys on this device</label>
+            <p class="hint">Keys and text travel from your browser through this site&rsquo;s small proxy to the provider you chose. The code does not store or log them, and you can read it on GitHub.</p>
+          </fieldset>
+
+          <label class="check"><input type="checkbox" id="consent"> Everyone in this conversation knows it is being analysed and agrees.</label>
+
+          <div class="actions">
+            <button id="run" class="primary" type="button">Read between the lines</button>
+            <button id="sample" class="quiet" type="button">Load the sample</button>
+          </div>
+          <p id="status" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Emotion cues in text and speech are weak evidence. Treat every reading as a hypothesis, never a fact. Not for hiring, legal or medical decisions. <a href="https://github.com/nxveenx/Subtext/blob/main/ETHICS.md">Responsible use</a> &middot; MIT licensed</p>
+  </footer>
+
+  <script src="lib.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

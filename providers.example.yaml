@@ -1,0 +1,42 @@
+# Copy to providers.yaml and edit.
+#
+# subtext talks to any OpenAI-compatible chat endpoint. Providers are tried
+# top to bottom. If one is rate limited (429), down, or its key is missing,
+# the next one is used automatically.
+#
+# IMPORTANT
+# - Free tiers, limits and model names change often. Check each provider's
+#   current docs and fix the `model` values below before relying on them.
+# - Many free tiers may log prompts or use them for training. subtext only
+#   sends transcript text and numeric features, never raw audio or video, but
+#   that text can still be sensitive.
+# - Use one key per provider, your own, within each provider's terms. Making
+#   many accounts at one provider to multiply its quota usually breaks them.
+
+providers:
+  # Free-tier cloud providers. Sign up at each, create a key, and set the env
+  # var named in api_key_env. Add as many as you like: the more you add, the
+  # more free capacity you have before everything is rate limited.
+  #   Groq:       console.groq.com
+  #   Gemini:     aistudio.google.com/apikey
+  #   OpenRouter: openrouter.ai/keys
+  #   Cerebras:   cloud.cerebras.ai
+  - name: groq
+    base_url: https://api.groq.com/openai/v1
+    model: llama-3.3-70b-versatile
+    api_key_env: GROQ_API_KEY
+
+  - name: gemini
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai
+    model: gemini-2.0-flash
+    api_key_env: GEMINI_API_KEY
+
+  - name: openrouter-free
+    base_url: https://openrouter.ai/api/v1
+    model: meta-llama/llama-3.3-70b-instruct:free
+    api_key_env: OPENROUTER_API_KEY
+
+  - name: cerebras
+    base_url: https://api.cerebras.ai/v1
+    model: llama-3.3-70b
+    api_key_env: CEREBRAS_API_KEY

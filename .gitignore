@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+providers.yaml
+report.md
+report.json
+*.mp4
+*.wav
+.env
